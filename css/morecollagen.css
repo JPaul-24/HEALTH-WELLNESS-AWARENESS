@@ -1,0 +1,112 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eef4ff, #f9fbff);
+    color: #2c3e50;
+}
+header {
+    background: #1a1a2e;
+    padding: 25px;
+    text-align: center;
+    color: #fdf6ec;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #c9973a;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.yoww, .ulit {
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.juice, .ulit1 {
+    max-width: 1100px;
+    width: 100%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.juice img {
+    width: 350px;
+    border-radius: 15px;
+}
+
+.ulit1 img {
+    width: 260px;
+    border-radius: 15px;
+}
+
+.juice p, .ulit1 p {
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.des {
+    display: block;
+    margin-top: 18px;
+    font-weight: 600;
+    color: #4f7de0;
+    font-size: 17px;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #4f7de0;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.links {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.links a {
+    text-decoration: none;
+    background: linear-gradient(90deg, #6a9cff, #4f7de0);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.links a:hover {
+    background: linear-gradient(90deg, #4f7de0, #6a9cff);
+}
+
+@media (max-width: 900px) {
+    .juice, .ulit1 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .juice img,
+    .ulit1 img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .juice p,
+    .ulit1 p {
+        text-align: justify;
+    }
+}
